@@ -1,0 +1,62 @@
+{
+  "slug": "tankquility-aquariums",
+  "biz": "Tankquility Aquariums",
+  "detail_name": "Tankquility Aquariums",
+  "matched_name": "Tankquility Aquariums",
+  "matched_addr": "1207 Main St, Great Bend, KS 67530",
+  "fid": "0x87a38b04b7787aed:0x19e9a6677b6b5ba8",
+  "source": "google-maps-listing",
+  "harvested": "2026-12-10T17:18:17-0800",
+  "count": 6,
+  "photos": [
+    {
+      "file": "photo-1.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVL5EQwo1ChGt04Gpv2GzwmEJfsD9Zzdwkr3w7QO7KYTn9V31820hlAtUHiKRXZqvcX-eo4xEu4YCCCA14SM97gl-Fz1tot3j_H_SX0QJDoEQJa_Tj1useInJkvK5T8zqo9gFvhKq2TAMy=w900-h675-p-k-no",
+      "bytes": 129922,
+      "w": 900,
+      "h": 675,
+      "sha256": "d2a025f5e997ee18"
+    },
+    {
+      "file": "photo-2.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPdIN_eHXf-5SKc0uHt0ck8RcDRbdtMr_OhYqQVsVAj8JPc0HBcK9t14AHoC1Z7mzFhk465ilDAtuz1Qxb2d8x5j7-4-iJ8vUkQz30cXUvHEEROEyTnodo2Glv6fGOisw_yITrbwK6QLM=w900-h675-p-k-no",
+      "bytes": 146665,
+      "w": 900,
+      "h": 675,
+      "sha256": "7e432756a2c077ef"
+    },
+    {
+      "file": "photo-3.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZMTrYNPN252efFFH2Bg4tu6C59aW_AGV-q8mog03Py_fz-gBISHIHGTCHYLMTA-w45KM4pkTLWip0DHk8Cm3YITaSiIP5n8D8PTNNAusEun0gVm_VeTpg6Lr7PAMNtbSc2WIy5tXnOvBu=w900-h675-p-k-no",
+      "bytes": 127920,
+      "w": 900,
+      "h": 675,
+      "sha256": "10bc32eddb950751"
+    },
+    {
+      "file": "photo-4.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfe97z4_XfvFUD50MZB20koQR2iBKlpz084UjF74ew2bAM8SzzReZ129_s8oJqtDGKQ1h3kHfi6YRYU0nNLKByqgPMt705bFmYocObo3EFUMP8kDoXgSsWPW_XVLCtqcOvftuQg9P7EGA4=w900-h675-p-k-no",
+      "bytes": 94634,
+      "w": 900,
+      "h": 675,
+      "sha256": "970faa01c4ba3328"
+    },
+    {
+      "file": "photo-5.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc5ynKi9PpGIglF5lJwfcAISlXWH1QxdFkHTRmbadiwLTqbk6H-Qj5vECxD7D5p-_bTjQPCLVIOHNFzrWOcwIqvdBF1hAK5-hH4AbHp6EPXErbz9tcB9PgiDlLHkyceNJAuLqU_ZV_9Nig=w900-h675-p-k-no",
+      "bytes": 128993,
+      "w": 900,
+      "h": 675,
+      "sha256": "fc14616d06fbc0bd"
+    },
+    {
+      "file": "photo-6.jpg",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHAs4mdH_kQMq8xeFXy1NvpNNTEynSPtIxUCkNQPguMogfAF4Hw5hXxpTFqnaEIcoOzCt_rCO88YnylQbzPXZdOGUrK6irVa0JUdSBmD3y1kk9v6sQL1O_MfGRSgLCyYyGHQtGI6kBO-OP=w900-h675-p-k-no",
+      "bytes": 117051,
+      "w": 900,
+      "h": 675,
+      "sha256": "c143ed90829e39b3"
+    }
+  ],
+  "photos_available_on_listing": 10
+}

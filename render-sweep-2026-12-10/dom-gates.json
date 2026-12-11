@@ -1,0 +1,154 @@
+[
+ {
+  "page": "/",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [
+   1034
+  ],
+  "file": "home-desktop.png"
+ },
+ {
+  "page": "/",
+  "vp": "mobile",
+  "sw": 390,
+  "iw": 390,
+  "over": [],
+  "maps": [
+   344
+  ],
+  "file": "home-mobile.png"
+ },
+ {
+  "page": "/about",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [],
+  "file": "about-desktop.png"
+ },
+ {
+  "page": "/about",
+  "vp": "mobile",
+  "sw": 390,
+  "iw": 390,
+  "over": [],
+  "maps": [],
+  "file": "about-mobile.png"
+ },
+ {
+  "page": "/shop",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [],
+  "file": "shop-desktop.png"
+ },
+ {
+  "page": "/shop",
+  "vp": "mobile",
+  "sw": 390,
+  "iw": 390,
+  "over": [],
+  "maps": [],
+  "file": "shop-mobile.png"
+ },
+ {
+  "page": "/services",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [],
+  "file": "services-desktop.png"
+ },
+ {
+  "page": "/services",
+  "vp": "mobile",
+  "sw": 390,
+  "iw": 390,
+  "over": [],
+  "maps": [],
+  "file": "services-mobile.png"
+ },
+ {
+  "page": "/office-aquarium-installation-great-bend",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [],
+  "file": "office-aquarium-installation-great-bend-desktop.png"
+ },
+ {
+  "page": "/office-aquarium-installation-great-bend",
+  "vp": "mobile",
+  "sw": 390,
+  "iw": 390,
+  "over": [],
+  "maps": [],
+  "file": "office-aquarium-installation-great-bend-mobile.png"
+ },
+ {
+  "page": "/aquarium-maintenance-great-bend",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [],
+  "file": "aquarium-maintenance-great-bend-desktop.png"
+ },
+ {
+  "page": "/aquarium-maintenance-great-bend",
+  "vp": "mobile",
+  "sw": 390,
+  "iw": 390,
+  "over": [],
+  "maps": [],
+  "file": "aquarium-maintenance-great-bend-mobile.png"
+ },
+ {
+  "page": "/contact",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [
+   1034
+  ],
+  "file": "contact-desktop.png"
+ },
+ {
+  "page": "/contact",
+  "vp": "mobile",
+  "sw": 390,
+  "iw": 390,
+  "over": [],
+  "maps": [
+   344
+  ],
+  "file": "contact-mobile.png"
+ },
+ {
+  "page": "/privacy",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [],
+  "file": "privacy-desktop.png"
+ },
+ {
+  "page": "/privacy",
+  "vp": "mobile",
+  "sw": 390,
+  "iw": 390,
+  "over": [],
+  "maps": [],
+  "file": "privacy-mobile.png"
+ }
+]

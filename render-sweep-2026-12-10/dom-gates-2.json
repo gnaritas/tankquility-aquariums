@@ -1,0 +1,138 @@
+[
+ {
+  "page": "/",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [
+   1034
+  ]
+ },
+ {
+  "page": "/",
+  "vp": "mobile",
+  "sw": 474,
+  "iw": 474,
+  "over": [],
+  "maps": [
+   344
+  ]
+ },
+ {
+  "page": "/about",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/about",
+  "vp": "mobile",
+  "sw": 474,
+  "iw": 474,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/shop",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/shop",
+  "vp": "mobile",
+  "sw": 474,
+  "iw": 474,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/services",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/services",
+  "vp": "mobile",
+  "sw": 474,
+  "iw": 474,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/office-aquarium-installation-great-bend",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/office-aquarium-installation-great-bend",
+  "vp": "mobile",
+  "sw": 474,
+  "iw": 474,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/aquarium-maintenance-great-bend",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/aquarium-maintenance-great-bend",
+  "vp": "mobile",
+  "sw": 474,
+  "iw": 474,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/contact",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": [
+   1034
+  ]
+ },
+ {
+  "page": "/contact",
+  "vp": "mobile",
+  "sw": 474,
+  "iw": 474,
+  "over": [],
+  "maps": [
+   344
+  ]
+ },
+ {
+  "page": "/privacy",
+  "vp": "desktop",
+  "sw": 1265,
+  "iw": 1280,
+  "over": [],
+  "maps": []
+ },
+ {
+  "page": "/privacy",
+  "vp": "mobile",
+  "sw": 474,
+  "iw": 474,
+  "over": [],
+  "maps": []
+ }
+]
