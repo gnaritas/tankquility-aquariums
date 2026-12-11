@@ -129,8 +129,9 @@ P["index.html"] = (head(
     "Tankquility Aquariums is Great Bend's aquarium pet store: about 80 tanks with nearly 100 species of fish, plus tanks, lights, heaters, filters, pumps and water conditioners on 1207 Main Street.",
     "/", LD_STORE + ld_breadcrumb([("Home","/")]))
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/")}
-<main>
+<main id="main">
 <section class="hero">
   <div class="wrap herogrid">
     <div>
@@ -190,8 +191,9 @@ P["about.html"] = (head(
     "How Brad and Danelle Fanshier turned a decades-long fishkeeping dream into Tankquility Aquariums on Main Street in Great Bend, Kansas — and why the shop's first Cookie Contest entry won first place.",
     "/about", ld_breadcrumb([("Home","/"),("Our Story","/about")]))
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/about")}
-<main>
+<main id="main">
 <section class="pagehead"><div class="wrap">
   <p class="kicker">Our story</p>
   <h1>From a Kansas State fish-counter dream to Main Street</h1>
@@ -216,8 +218,9 @@ P["shop.html"] = (head(
     "Live freshwater fish including African cichlids, plus tanks, lights, heaters, filters, pumps and water conditioners at Tankquility Aquariums in Great Bend, Kansas. Saltwater planned after the new year.",
     "/shop", ld_breadcrumb([("Home","/"),("Fish &amp; Supplies","/shop")]))
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/shop")}
-<main>
+<main id="main">
 <section class="pagehead"><div class="wrap">
   <p class="kicker">Fish &amp; supplies</p>
   <h1>Everything a working aquarium runs on</h1>
@@ -265,8 +268,9 @@ P["services.html"] = (head(
         ("Do you carry saltwater fish?", "Saltwater is planned for after the new year; today's shop is freshwater across roughly eighty tanks."),
       ]))
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/services")}
-<main>
+<main id="main">
 <section class="pagehead"><div class="wrap">
   <p class="kicker">Services</p>
   <h1>We build it. We stock it. We keep it running.</h1>
@@ -313,8 +317,9 @@ P["office-aquarium-installation-great-bend.html"] = (head(
     "/office-aquarium-installation-great-bend", ld_breadcrumb([("Home","/"),("Services","/services"),("Office &amp; home installations","/office-aquarium-installation-great-bend")])
     + ld_service("Office & home aquarium installation", "Custom aquarium installation for medical and dental offices and larger homes in Great Bend, Kansas, by Tankquility Aquariums."))
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/services")}
-<main>
+<main id="main">
 <section class="pagehead"><div class="wrap">
   <p class="kicker">Service detail</p>
   <h1>Office &amp; home aquarium installations, Great Bend</h1>
@@ -345,8 +350,9 @@ P["aquarium-maintenance-great-bend.html"] = (head(
     "/aquarium-maintenance-great-bend", ld_breadcrumb([("Home","/"),("Services","/services"),("Maintenance &amp; care","/aquarium-maintenance-great-bend")])
     + ld_service("Aquarium maintenance & care", "Scheduled aquarium maintenance for medical and dental offices and larger homes in Great Bend, Kansas, by Tankquility Aquariums."))
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/services")}
-<main>
+<main id="main">
 <section class="pagehead"><div class="wrap">
   <p class="kicker">Service detail</p>
   <h1>Aquarium maintenance &amp; care, Great Bend</h1>
@@ -376,8 +382,9 @@ P["contact.html"] = (head(
     "Visit Tankquility Aquariums at 1207 Main Street, Great Bend, KS. Call 785-760-4303 or send a note — hours, map and contact form.",
     "/contact", ld_breadcrumb([("Home","/"),("Visit","/contact")]))
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/contact")}
-<main>
+<main id="main">
 <section class="pagehead"><div class="wrap">
   <p class="kicker">Visit</p>
   <h1>1207 Main Street. Come see what's swimming.</h1>
@@ -416,8 +423,9 @@ P["privacy.html"] = (head(
     "How Tankquility Aquariums handles the information you send through this site's contact form.",
     "/privacy", ld_breadcrumb([("Home","/"),("Privacy","/privacy")]))
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/privacy")}
-<main>
+<main id="main">
 <section class="pagehead"><div class="wrap"><h1>Privacy, plainly</h1></div></section>
 <section class="sect"><div class="wrap prose">
   <p>This site has one form. If you use it, we receive the fields you fill in: your name, phone number (optional), email address (optional), and your message. That information goes to the shop so Tankquility can answer you — nothing else is collected, and it isn't sold or shared.</p>
@@ -433,8 +441,9 @@ P["thanks.html"] = (head(
     "Your note is on its way to Tankquility Aquariums in Great Bend, Kansas.",
     "/thanks")
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/")}
-<main>
+<main id="main">
 <section class="sect"><div class="wrap prose center">
   <h1>Thank you — your note is in.</h1>
   <p class="lede">It goes straight to the shop at 1207 Main Street. If it's urgent, call <a href="{PHONE_HREF}">{PHONE}</a> — the phone gets answered faster than the inbox on busy days.</p>
@@ -449,8 +458,9 @@ P["404.html"] = (head(
     "That page isn't here — head back to Tankquility Aquariums in Great Bend, Kansas.",
     "/404")
 + f'''<body>
+<a class="skip" href="#main">Skip to content</a>
 {nav("/")}
-<main>
+<main id="main">
 <section class="sect"><div class="wrap prose center">
   <h1>This page went school.</h1>
   <p class="lede">We couldn't find what you were looking for. The fish, though, are exactly where they always are.</p>
@@ -467,7 +477,7 @@ for fn, body in P.items():
     print("wrote", fn, len(body))
 
 # sitemap
-urls = ["", "/about", "/shop", "/services", "/office-aquarium-installation-great-bend",
+urls = ["/", "/about", "/shop", "/services", "/office-aquarium-installation-great-bend",
         "/aquarium-maintenance-great-bend", "/contact", "/privacy"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u in urls:
