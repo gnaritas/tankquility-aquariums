@@ -126,9 +126,9 @@ h3{font-family:var(--serif);font-size:1.15rem;margin-bottom:10px;color:var(--dee
 @media (max-width:860px){
   .herogrid,.split,.cards3,.cards2,.footgrid{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr;gap:8px}
-  .topwrap{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
-  .brand{grid-column:1;grid-row:1}
-  .btn-call{grid-column:2;grid-row:1;justify-self:end}
+  .topwrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+  .brand{grid-column:1;grid-row:1;min-width:0;white-space:normal}
+  .btn-call{grid-column:2;grid-row:1;justify-self:end;font-size:.85rem;padding:9px 12px}
   .nav{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;gap:6px 16px}
   .hero{padding:44px 0 40px}
   .sect{padding:40px 0}
