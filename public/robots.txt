@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tankquility-aquariums-demo.up.railway.app/sitemap.xml
